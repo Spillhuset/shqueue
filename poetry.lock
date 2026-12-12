@@ -1516,5 +1516,5 @@ testing = ["coverage[toml]", "zope.event", "zope.testing"]
 
 [metadata]
 lock-version = "2.0"
-python-versions = "3.14.8"
-content-hash = "f6367a73471976c397c77039df1d3b5f39d31bb6bb0a91479d39ced215714545"
+python-versions = "3.15.3"
+content-hash = "2a03cc22b385129e0ecbf78855d0df555b2dec9b9c361385ddd3da197368b2af"
